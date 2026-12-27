@@ -1,0 +1,45 @@
+{
+  "persons": [
+    {
+      "name": "asdfhjk",
+      "number": "12345678",
+      "id": "yxjOtb6qbBg"
+    },
+    {
+      "name": "adsgtbyvbe",
+      "number": "42546787254",
+      "id": "CSV1NbY4rvE"
+    },
+    {
+      "name": "asdfghergv",
+      "number": "124345674",
+      "id": "Klw-DbfH6ws"
+    },
+    {
+      "name": "sarc",
+      "number": "13456342",
+      "id": "m5Go-snOAh4"
+    },
+    {
+      "name": "sd",
+      "number": "eqe",
+      "id": "zUnjVYUFaLo"
+    },
+    {
+      "name": "h",
+      "number": "5",
+      "id": "_aK7gpSKzbc"
+    },
+    {
+      "name": "brain less=",
+      "number": "prerna",
+      "id": "O9xpkjDPu74"
+    },
+    {
+      "name": "with brain=",
+      "number": "yohan and abhinav",
+      "id": "J4zVE__DbAQ"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
