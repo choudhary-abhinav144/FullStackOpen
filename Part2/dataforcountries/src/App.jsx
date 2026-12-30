@@ -81,7 +81,7 @@ const App=()=>{
   
   return(
     <div>
-      find countries <input type="text" onChange={handleInput} value={toShow}/>
+      find countries <input type="text" onChange={handleInput} />
       <Display country={country} toShow={toShow} setToShow={setToShow}/>
     </div>
   )
