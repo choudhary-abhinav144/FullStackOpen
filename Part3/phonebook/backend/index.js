@@ -35,7 +35,7 @@ let persons=[
     }
 ]
 app.get('/',(request,response)=>{
-    response.send('<h1>hello</h1>')
+    response.send('<h1>hello world</h1>')
 })
 
 app.get('/api/persons',(request,response)=>{
