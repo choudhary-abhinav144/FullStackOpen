@@ -1,0 +1,20 @@
+.notification{
+    padding-left: 3px;
+    font-size: 30px;
+    background-color:rgb(204, 204, 204);
+    border:solid;
+    border-color: green;
+    border-radius: 4px;
+    margin: 4px;
+    color: green;
+}
+.error{
+    padding-left: 3px;
+    font-size: 30px;
+    background-color:rgb(204, 204, 204);
+    border:solid;
+    border-color: red;
+    border-radius: 4px;
+    margin: 4px;
+    color: red;
+}
